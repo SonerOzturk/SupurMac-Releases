@@ -4,7 +4,7 @@
 
 macOS için temizlik, uygulama kaldırma, disk analizi, sistem durumu ve bakım aracı.
 
-**[⬇ Son sürümü indir](https://github.com/SonerOzturk/SupurMac-Releases/releases/latest)**
+**[⬇ Son sürümü indir](https://github.com/SonerOzturk/SupurMac-Releases/releases/latest)** · [Kaynak kod](https://github.com/SonerOzturk/SupurMac)
 
 ## Özellikler
 
@@ -47,7 +47,7 @@ shasum -a 256 SupurMac-<sürüm>.dmg
 
 A cleanup, uninstaller, disk analyzer, system status and maintenance tool for macOS.
 
-**[⬇ Download the latest release](https://github.com/SonerOzturk/SupurMac-Releases/releases/latest)**
+**[⬇ Download the latest release](https://github.com/SonerOzturk/SupurMac-Releases/releases/latest)** · [Source code](https://github.com/SonerOzturk/SupurMac)
 
 ### Features
 
