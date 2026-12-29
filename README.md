@@ -8,7 +8,7 @@ macOS için temizlik, uygulama kaldırma, disk analizi, sistem durumu ve bakım 
 
 ## Özellikler
 
-- **Temizle:** Önbellekler, günlükler, geliştirici araçlarının artıkları (Xcode, Homebrew, npm, pip…), tarayıcı önbellekleri ve Çöp Sepeti. Silinecek her dosyayı ağaç görünümünde gösterir.
+- **Temizle:** Önbellekler, günlükler, geliştirici araçlarının artıkları (Xcode, Homebrew, npm, pip…), tarayıcı önbellekleri ve Çöp Sepeti. Proje derleme klasörlerini, simülatör sürümlerini, eski kurulum dosyalarını, silinmiş uygulama artıklarını ve sistem günlüklerini de bulur. Silinecek her dosyayı ağaç görünümünde gösterir.
 - **Uygulamalar:** Uygulamayı ve tüm artıklarını (destek dosyaları, tercihler, kapsayıcılar, başlangıç öğeleri) birlikte kaldırır.
 - **Analiz:** Diskte yer kaplayan klasörleri ve büyük dosyaları bulur.
 - **Durum:** Sağlık puanı, işlemci (çekirdek başına), GPU, bellek, pil, disk, ağ ve sıcaklık kartları; tüm süreçlerin listesi, "Bu neden çalışıyor?" açıklaması, Sonlandır ve Zorla Çık.
@@ -31,7 +31,7 @@ Uygulama Apple Developer ID ile imzalı ve Apple'ın noter onayından (notarizat
 
 ## Gizlilik
 
-SüpürMac internete bağlanmaz; veri toplamaz ve hiçbir yere göndermez. Silinen dosyalar varsayılan olarak Çöp Sepeti'ne taşınır.
+SüpürMac internete bağlanmaz; veri toplamaz ve hiçbir yere göndermez. Silinen dosyalar varsayılan olarak Çöp Sepeti'ne taşınır; sistem verileri ve simülatör sürümleri ise kalıcı silinir (uygulama bunu önceden belirtir).
 
 ## Doğrulama
 
@@ -51,7 +51,7 @@ A cleanup, uninstaller, disk analyzer, system status and maintenance tool for ma
 
 ### Features
 
-- **Clean:** caches, logs, developer tool leftovers (Xcode, Homebrew, npm, pip…), browser caches and the Trash, with a tree of every file to be removed.
+- **Clean:** caches, logs, developer tool leftovers (Xcode, Homebrew, npm, pip…), browser caches and the Trash. Also finds project build folders, simulator runtimes, old installers, leftovers of deleted apps and system logs, with a tree of every file to be removed.
 - **Apps:** uninstalls an app together with all its leftovers.
 - **Analyze:** finds the folders and large files taking up space.
 - **Status:** health score, per-core CPU, GPU, memory, battery, disk, network and temperature cards; a full process list with "Why is this running?", Terminate and Force Quit.
@@ -71,4 +71,4 @@ Open the `.dmg` and drag **SupurMac** to **Applications**. Signed with Apple Dev
 
 ### Privacy
 
-SupurMac makes no network connections and collects no data. Deleted files go to the Trash by default.
+SupurMac makes no network connections and collects no data. Deleted files go to the Trash by default; system data and simulator runtimes are deleted permanently (the app says so beforehand).
